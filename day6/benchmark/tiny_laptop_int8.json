@@ -1,0 +1,11 @@
+{
+  "device": "laptop",
+  "model": "model_int8.tflite",
+  "bytes": 33304,
+  "samples": 556,
+  "accuracy": 0.8111510791366906,
+  "median_ms": 0.1541,
+  "p95_ms": 0.16795,
+  "threads": 1,
+  "platform": "Windows-10-10.0.26300-SP0"
+}

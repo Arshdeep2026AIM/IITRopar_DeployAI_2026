@@ -1,0 +1,12 @@
+{
+  "device": "esp32_s3",
+  "model": "model_int8.tflite",
+  "bytes": 33304,
+  "samples": 556,
+  "accuracy": 0.8201438848920863,
+  "median_ms": 173.998,
+  "p95_ms": 174.015,
+  "median_roundtrip_ms": 538.1100574995799,
+  "threads": 1,
+  "platform": "Linux-6.8.0-155-generic-x86_64-with-glibc2.39"
+}

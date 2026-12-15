@@ -1,0 +1,11 @@
+transformers
+datasets
+peft
+accelerate
+scikit-learn
+pandas
+matplotlib
+torch
+numpy
+ipykernelbitsandbytes>=0.46.1
+

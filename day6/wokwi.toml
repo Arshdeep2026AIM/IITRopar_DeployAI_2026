@@ -1,0 +1,6 @@
+[wokwi]
+version = 1
+firmware = "arduino/ESP32_Inference/build/esp32.esp32.esp32s3/ESP32_Inference.ino.bin"
+elf = "arduino/ESP32_Inference/build/esp32.esp32.esp32s3/ESP32_Inference.ino.elf"
+rfc2217ServerPort = 4000
+
