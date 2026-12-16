@@ -1,0 +1,12 @@
+{
+  "source_note": "Training copy based on the DeployAI 2026 programme details supplied for Days 2–8; confirm any later programme changes before public use.",
+  "sessions": [
+    {"day": 2, "date": "2026-12-08", "title": "Python for AI, Data Processing & Machine Learning", "speaker": "Dr. Santosh and IIT Ropar Faculty & Team"},
+    {"day": 3, "date": "2026-12-09", "title": "Deep Learning Fundamentals with PyTorch", "speaker": "IIT Ropar Faculty & Team"},
+    {"day": 4, "date": "2026-12-10", "title": "From Training to Inference", "speaker": "Mr. Rahul Agrawal, Samsung"},
+    {"day": 5, "date": "2026-12-11", "title": "Model Conversion & Interoperability", "speaker": "Rahul Pathak"},
+    {"day": 6, "date": "2026-12-12", "title": "Model Optimization for Deployment", "speaker": "Ms. Niharika Ahuja, Google / Dr. Mukesh Saini"},
+    {"day": 7, "date": "2026-12-14", "title": "Transformers and Large Language Models", "speaker": "Prof. Vinit Jakhetiya, IIT Jammu"},
+    {"day": 8, "date": "2026-12-15", "title": "Agentic AI & Agentic Workflow", "speaker": "Mr. Haroon Ansari, LinkedIn"}
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "input_size": 64,
+  "hidden_size": 32,
+  "num_classes": 10,
+  "pixel_divisor": 16.0
+}

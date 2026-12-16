@@ -1,0 +1,9 @@
+{
+  "source_note": "Illustrative lab FAQ, not official DeployAI policy.",
+  "faqs": [
+    {"question": "Do I need a GPU for the offline agent lab?", "answer": "No. The offline routing, schedule and calculator exercises run on CPU using standard Python.", "tags": ["gpu", "cpu", "hardware", "offline", "need"]},
+    {"question": "What is a tool in an AI agent?", "answer": "A tool is a permitted function or service the agent can call to obtain information or perform a bounded action.", "tags": ["tool", "agent", "function", "call"]},
+    {"question": "Is the local LLM router required?", "answer": "No. It is an optional extension that needs model weights. The core notebook works offline without an LLM.", "tags": ["llm", "router", "model", "download", "optional"]},
+    {"question": "Can the agent execute arbitrary code?", "answer": "No. This teaching agent calls only explicitly registered tools. The calculator uses an allowlisted arithmetic parser.", "tags": ["safe", "secure", "security", "code", "execute"]}
+  ]
+}
