@@ -29,7 +29,7 @@ ALLOWED_BINOPS = {
 ALLOWED_UNARY = {ast.UAdd: operator.pos, ast.USub: operator.neg}
 
 
-def load_json(path: Path) -> dict:
+def load_json(path: Path) -> di-ct:
     with path.open(encoding="utf-8") as f:
         return json.load(f)
 
