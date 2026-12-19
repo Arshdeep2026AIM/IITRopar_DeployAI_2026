@@ -1,0 +1,6 @@
+[submodule "day11/deployAI_day11_yoloapk"]
+	path = day11/deployAI_day11_yoloapk
+	url = https://github.com/Arshdeep2026AIM/deployAI_day11_yoloapk.git
+[submodule "day12/iit-ropar-pytorch-onnx-fastapi"]
+	path = day12/iit-ropar-pytorch-onnx-fastapi
+	url = https://github.com/eranirudhkumar/iit-ropar-pytorch-onnx-fastapi.git
